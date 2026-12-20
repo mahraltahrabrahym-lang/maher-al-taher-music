@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>ماهر الطاهر | الموسيقى السودانية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <img class="profile" src="assets/profile.jpg" alt="الصورة الشخصية لماهر الطاهر"
+         onerror="this.src='assets/profile-placeholder.svg'">
+    <div class="hero-copy">
+      <p class="eyebrow">منصة الموسيقى السودانية</p>
+      <h1>ماهر الطاهر</h1>
+      <p>مساحة تجمع نغمات السودان في مكان واحد</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>أهلاً بكم في منصتنا</h2>
+      <p>استمع إلى الأغاني السودانية وابحث باسم الفنان أو الأغنية.</p>
+    </section>
+
+    <section class="library">
+      <div class="section-head">
+        <h2>مكتبة الأغاني</h2>
+        <input id="search" type="search" placeholder="ابحث باسم الأغنية أو الفنان..." aria-label="بحث">
+      </div>
+      <div id="song-list" class="song-list"></div>
+      <p class="hint">هذه نسخة أولية. أضف ملفات صوتية تملك حق نشرها داخل مجلد songs، ثم حدّث قائمة الأغاني في script.js.</p>
+    </section>
+
+    <section class="player-panel">
+      <h2>مشغل الأغاني</h2>
+      <p id="now-playing">اختر أغنية من القائمة للاستماع إليها</p>
+      <audio id="audio-player" controls preload="none"></audio>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> ماهر الطاهر — الموسيقى السودانية</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

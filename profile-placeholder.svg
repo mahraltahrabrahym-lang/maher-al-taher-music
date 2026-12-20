@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<rect width="400" height="400" fill="#242424"/>
+<circle cx="200" cy="145" r="76" fill="#d8bd68"/>
+<path d="M65 370c8-92 57-137 135-137s127 45 135 137" fill="#d8bd68"/>
+<text x="200" y="390" text-anchor="middle" font-size="18" fill="#fff">ضع صورتك الشخصية باسم profile.jpg</text>
+</svg>
